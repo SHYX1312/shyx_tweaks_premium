@@ -1,0 +1,29 @@
+{
+  "name": "Tactical Shooters",
+  "description": "Optimizations for tactical shooters. Focus on input response and CPU prioritization.",
+  "recommended_games": ["Escape from Tarkov", "The Finals", "Battlefield 2042", "Call of Duty: Modern Warfare III"],
+  "tweaks": [
+    "ultimate_perf",
+    "cpu_priority",
+    "processor_perf",
+    "hpet_disable",
+    "scheduler_tune",
+    "priority_boost",
+    "timer_resolution",
+    "usb_suspend",
+    "mouse_perf",
+    "hid_process",
+    "game_mode",
+    "fullscreen_opt",
+    "sysmain",
+    "diagnostic_svc",
+    "telemetry",
+    "activity_history"
+  ],
+  "notes": [
+    "Maximum input response optimization",
+    "CPU priority tuning for gaming",
+    "Timer resolution improvements",
+    "Reduces system latency"
+  ]
+}

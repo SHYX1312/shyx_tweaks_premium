@@ -1,0 +1,27 @@
+{
+  "name": "Battle Royale",
+  "description": "Balanced optimizations for large-map BR games. Focus on stability and consistent frametimes.",
+  "recommended_games": ["Fortnite", "Apex Legends", "PUBG: Battlegrounds", "Call of Duty: Warzone"],
+  "tweaks": [
+    "cpu_priority",
+    "processor_perf",
+    "core_parking",
+    "mmcss",
+    "usb_suspend",
+    "mouse_perf",
+    "game_mode",
+    "game_bar",
+    "gpu_scheduling",
+    "shader_cache",
+    "sysmain",
+    "background_apps",
+    "telemetry",
+    "tailored_exp"
+  ],
+  "notes": [
+    "Balanced performance settings",
+    "Optimizes shader cache for large maps",
+    "Reduces background process interference",
+    "Maintains system stability"
+  ]
+}

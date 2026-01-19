@@ -1,0 +1,67 @@
+{
+  "version": "2.1.0",
+  "name": "SHYX TWEAKS PREMIUM",
+  "description": "Competitive Gaming Performance Optimization",
+  "author": "SHYX TWEAKS",
+  "compatible_games": [
+    "Fortnite",
+    "Counter-Strike 2",
+    "Valorant",
+    "Apex Legends",
+    "Call of Duty: Warzone",
+    "Call of Duty: Modern Warfare III",
+    "Rainbow Six Siege",
+    "Overwatch 2",
+    "PUBG: Battlegrounds",
+    "Escape from Tarkov",
+    "Battlefield 2042",
+    "The Finals"
+  ],
+  "anti_cheat_compliance": [
+    "EAC",
+    "BattleEye",
+    "FACEIT",
+    "Vanguard",
+    "Ricochet"
+  ],
+  "safety_features": [
+    "restore_point_creation",
+    "individual_toggle_control",
+    "no_automatic_changes",
+    "revert_capability",
+    "hash_verification"
+  ],
+  "tweaks": {
+    "timer_resolution": {
+      "name": "Timer Resolution",
+      "description": "Set system timer to 0.5ms",
+      "registry": {
+        "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Session Manager\\kernel": {
+          "GlobalTimerResolutionRequests": {
+            "type": "REG_DWORD",
+            "apply": 1,
+            "revert": 0
+          }
+        }
+      }
+    },
+    "mouse_perf": {
+      "name": "Mouse Performance",
+      "description": "Optimize mouse sampling and buffer",
+      "registry": {
+        "HKCU\\Control Panel\\Mouse": {
+          "MouseSensitivity": {
+            "type": "REG_SZ",
+            "apply": "10",
+            "revert": "10"
+          },
+          "SmoothMouseXCurve": {
+            "type": "REG_BINARY",
+            "apply": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+            "revert": ""
+          }
+        }
+      }
+    }
+  }
+}

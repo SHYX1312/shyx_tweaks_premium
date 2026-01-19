@@ -1,0 +1,30 @@
+{
+  "name": "FPS Competitive",
+  "description": "Maximum performance for FPS games. Focuses on input latency and CPU performance.",
+  "recommended_games": ["Counter-Strike 2", "Valorant", "Rainbow Six Siege", "Overwatch 2"],
+  "tweaks": [
+    "ultimate_perf",
+    "cpu_priority",
+    "processor_perf",
+    "hpet_disable",
+    "core_parking",
+    "scheduler_tune",
+    "usb_suspend",
+    "mouse_perf",
+    "keyboard_filters",
+    "game_mode",
+    "game_bar",
+    "gpu_scheduling",
+    "sysmain",
+    "search_index",
+    "background_apps",
+    "telemetry",
+    "diagnostics"
+  ],
+  "notes": [
+    "Creates ultimate performance power plan",
+    "Optimizes CPU scheduling for gaming",
+    "Reduces input latency significantly",
+    "Disables unnecessary background services"
+  ]
+}
